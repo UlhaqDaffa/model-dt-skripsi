@@ -1,0 +1,10 @@
+Classification Metrics Summary:
+==================================================
+Accuracy:           0.6600
+Precision (macro):   0.6748
+Precision (weighted): 0.6743
+Recall (macro):      0.6605
+Recall (weighted):   0.6600
+F1-Score (macro):   0.6614
+F1-Score (weighted): 0.6609
+==================================================
